@@ -61,7 +61,7 @@ This project is an [Ecofintech Coop](https://ecofintech.coop) project licensed u
 
 
 
-
+![](https://camo.githubusercontent.com/ef2d87a64cd0925dde356a42e048ecdbbfe77528/68747470733a2f2f6e75626f2e6b6f6d756e2e6f72672f732f3558545237334e79474835746a374c2f70726576696577)
 
 
 
