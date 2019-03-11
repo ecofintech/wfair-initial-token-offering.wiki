@@ -1,276 +1,73 @@
-### Initial Token Offering (ITO)
 
 
-#  WFair Custodian Fees Open Cooperative Shares
+![](https://nubo.komun.org/s/yJrFDY64xCo9bJe/preview)
 
-Crowdfunding campaign for developing Wrapped Faircoin (WFAIR).
 
-10
+### Cooperative Income Smart Contract (ITO - Initial Token Offering)
 
-Wrapped Faircoin is an ERC20 token smart contract on Ethereum network backed by Faircoin asset for its use in decentralized exchanges (DEXs) and decentralized applications (DAPPs).
 
-11
-
-​
-
-12
+Crowdfunding campaign for developing Wrapped Faircoin (WFAIR). Wrapped Faircoin is an ERC20 token smart contract on Ethereum network backed by Faircoin asset for its use in decentralized exchanges (DEXs) and decentralized applications (DAPPs).
 
 Participants in the Initial Token Offering will receive Fair Token (FAIRT), redeemable at the end of the crowdsale by WFair Income Smart Contract (Lescovex ISC standar, contract name: Income Fair IFAIR).
 
-13
+![](https://nubo.komun.org/s/LyknfWXRQZ4C5D4/preview)
 
-​
-
-14
-
-​
-
-15
-
-​
-
-16
-
-## Cooperative Custodian Fees
-
-17
-
-​
-
-18
-
-The Custodian Nodes are the institution who holds the Faircoin assets and mint new WFAIR tokens for the merchants. In the case of WFAIR, this
-
-19
-
-will be played by the Local Nodes Federation of Ecofintech Coop and other certified parties. 
-
-20
-
-From the tokens minted, custodian fees will be charged for maintenance of the service. Fees will be charged in WFAIR tokens and exchanged to Ether for its distribution to Income Fair Smart Contract (IFAIR) holders.
-
-21
-
-​
-
-22
+# Cooperative Custodian Fees
+The Custodian Nodes are the institution who holds the Faircoin assets and mint new WFAIR tokens for the merchants. In the case of WFAIR, this will be played by the Local Nodes Federation of Ecofintech Coop and other certified parties. From the tokens minted, custodian fees will be charged for maintenance of the service. Fees will be charged in WFAIR tokens and exchanged to Ether for its distribution to Income Fair Smart Contract (IFAIR) holders.
 
 ### The WFAIR DAO
 
-23
-
-​
-
-24
-
 Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralized Autonomous Organization and to have right to vote on governance concerning WFAIR development and in validation Custodian Nodes and Merchants.
 
-25
+# IFAIR Initial Distribution
 
-​
+* 10% foundational entity (Ecofintech Coop)
 
-26
-
-​
-
-27
-
-```
-
-28
-
-Governance rights
-
-29
-
-```
-
-30
-
-​
-
-31
-
-### IFAIR Distribution (Income Fair Smart Contract)
-
-32
-
-​
-
-33
-
-​
-
-34
-
-```
-
-35
-
-10% foundational entity (Ecofintech Coop)
-
-36
-
-​
-
-37
-
-90% distributed among FAIRT token holders at the end of crowdsale
-
-38
-
-```
-
-39
-
-​
-
-40
+* 90% distributed among FAIRT token holders at the end of crowdsale
 
 ## Details:
+* `Rate: 1000FAIRT/ETH`
+* `Duration ITO: 21 days`
+* `Capped: max. 24ETH`
+* Name: `Fair Token`
+* `Symbol: FAIRT`
+* `Decimals: 18`
 
-41
-
-​
-
-42
-
-```
-
-43
-
-* Rate: 1000FAIRT/ETH
-
-44
-
-* Duration ITO: 21 days
-
-45
-
-* Capped: 24ETH
-
-46
-
-```
-
-47
-
-​
-
-48
-
-​
-
-49
-
-## Technical Papers:
-
-50
-
-​
-
-51
-
-* [En] https://nubo.komun.org/s/HrgFWJqxM4rSPon
-
-52
-
-* [ES] https://nubo.komun.org/s/GZQMDFbFDByACt5
-
-53
-
-​
-
-54
-
-​
-
-55
-
-## Contributing
-
-56
-
-​
-
-57
-
+# Participate
 Send Ether to:
+(pending address)
 
-58
+### Technical Papers:
+[Whitepaper 1.0 [EN]](https://nubo.komun.org/s/HrgFWJqxM4rSPon)
 
-​
+[Whitepaper 1.0 [ES]](https://nubo.komun.org/s/GZQMDFbFDByACt5)
 
-59
+### License
 
-* **address** 
 
-60
+This project is licensed under the `Creative Commons` license
 
-​
 
-61
 
-​
+![Fintech Cooperative Ecosystem](https://nubo.komun.org/s/5XTR73NyGH5tj7L/preview)
 
-62
 
-​
 
-63
+<p align="center">
+  <img width="600" height="200" src="https://ecofintech.coop">
+</p>
 
-## License
+[Ecofintech Coop](https://ecofintech.coop)
 
-64
 
-​
+***
 
-65
 
-This project is licensed under the Creative Commons license
+`Proyecto realizado como tarea para el Módulo 5: Programación en Ethereum M5T2 en el I Máster en Blockchain Aplicado: Programación, Fiscalidad y Criptoeconomía de la Universidad Europea Miguel Cervantes` 
 
-66
+![](https://nubo.komun.org/s/PRr2MPFq53jR8nB/preview)
 
-​
-
-67
-
-## Acknowledgments
-
-68
-
-​
-
-69
-
-* https://www.wbtc.network/
-
-70
-
-* https://weth.io/
-
-71
-
-​
-
-72
-
-​
-
-73
-
-https://ecofintech.coop
-
-74
-
-​
-
-75
-
-​
-
-76
-
-​
+`Respaldado por la tecnología Ethereum y librerías Open Zeppelin.`
+![](https://nubo.komun.org/s/Faf4QPqf4qQrHNe/preview)
 
 
