@@ -66,6 +66,9 @@ This project is licensed under the `Creative Commons` license
 
 
 [Ecofintech Coop](https://ecofintech.coop)
+Participate in our community channels!
+* [Telegram](https://t.me/joinchat/Iw2hjxEoq_-vM2gB6q7EAQ)
+* [Matrix/Riot:](https://about.riot.im/) #ecofintechcoopcommunity:matrix.org
 
 
 ***
