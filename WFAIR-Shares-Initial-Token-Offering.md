@@ -76,7 +76,7 @@ Participate in our community channels!
 ***
 
 
-`Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the I Master in Applied Blockchain: Programming, Auditing and Cryptoeconomics of the European University Miguel Cervantes` 
+`Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the [I Master in Applied Blockchain: Programming, Fiscalization and Cryptoeconomics](https://www.campusblockchain.es/master-en-blockchain) of the European University Miguel Cervantes` 
 
 ![](https://nubo.komun.org/s/PRr2MPFq53jR8nB/preview)
 
