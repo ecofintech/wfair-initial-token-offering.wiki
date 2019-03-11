@@ -43,7 +43,9 @@ Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralize
 
 # Participate
 Send Ether to:
-**0x695e0653BD662Ed0Deb7e9ECD480cf51A9c1eF12**
+
+* **0x695e0653BD662Ed0Deb7e9ECD480cf51A9c1eF12**
+
 (never send from an exchange)
 
 ### Technical Papers:
