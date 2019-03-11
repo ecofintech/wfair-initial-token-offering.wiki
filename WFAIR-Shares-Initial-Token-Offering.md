@@ -76,6 +76,8 @@ This project is licensed under the `Creative Commons` license
 ![](https://nubo.komun.org/s/Faf4QPqf4qQrHNe/preview)
 
 Trade WFAIR in our partnered Decentralised Exchanges:
+
+
 ![](https://nubo.komun.org/s/m9xAeTmqqbDWCFx/preview)
 
 
