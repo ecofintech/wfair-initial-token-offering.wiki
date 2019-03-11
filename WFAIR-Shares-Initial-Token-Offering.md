@@ -1,6 +1,11 @@
 
+ <p align="center"> 
+    <img src="https://github.com/ecofintech/wfair-initial-token-offering/blob/master/wfair.png">
+ </p>
 
-![](https://nubo.komun.org/s/yJrFDY64xCo9bJe/preview)
+
+
+
 
 
 ### Cooperative Income Smart Contract (ITO - Initial Token Offering)
@@ -9,8 +14,11 @@
 Crowdfunding campaign for developing Wrapped Faircoin (WFAIR). Wrapped Faircoin is an ERC20 token smart contract on Ethereum network backed by Faircoin asset for its use in decentralized exchanges (DEXs) and decentralized applications (DAPPs).
 
 Participants in the Initial Token Offering will receive Fair Token (FAIRT), redeemable at the end of the crowdsale by WFair Income Smart Contract (Lescovex ISC standar, contract name: Income Fair IFAIR).
+ <p align="center"> 
+    <img src="https://github.com/ecofintech/wfair-initial-token-offering/blob/master/smartcontract3.png">
+ </p>
 
-![](https://nubo.komun.org/s/LyknfWXRQZ4C5D4/preview)
+
 
 # Cooperative Custodian Fees
 The Custodian Nodes are the institution who holds the Faircoin assets and mint new WFAIR tokens for the merchants. In the case of WFAIR, this will be played by the Local Nodes Federation of Ecofintech Coop and other certified parties. From the tokens minted, custodian fees will be charged for maintenance of the service. Fees will be charged in WFAIR tokens and exchanged to Ether for its distribution to Income Fair Smart Contract (IFAIR) holders.
