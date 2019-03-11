@@ -40,6 +40,7 @@ Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralize
 * Name: `Fair Token`
 * `Symbol: FAIRT`
 * `Decimals: 18`
+* `Contracts source: https://github.com/ecofintech/wfair-initial-token-offering`
 
 # Participate
 Send Ether to:
