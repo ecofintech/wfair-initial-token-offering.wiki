@@ -57,16 +57,14 @@ Send Ether to:
 ### License
 
 
-This project is licensed under the `Creative Commons` license
-
-
-
-![Fintech Cooperative Ecosystem](https://nubo.komun.org/s/5XTR73NyGH5tj7L/preview)
+This project is an [Ecofintech Coop](https://ecofintech.coop) project licensed under the `Creative Commons` license
 
 
 
 
-[Ecofintech Coop](https://ecofintech.coop) (Fintech Cooperative Ecosystem)
+
+
+
 
 
 Participate in our community channels!
