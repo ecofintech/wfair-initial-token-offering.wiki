@@ -53,9 +53,6 @@ This project is licensed under the `Creative Commons` license
 
 
 
-<p align="center">
-  <img width="600" height="200" src="https://ecofintech.coop">
-</p>
 
 [Ecofintech Coop](https://ecofintech.coop)
 
