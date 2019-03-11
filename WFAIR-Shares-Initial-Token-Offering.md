@@ -82,7 +82,7 @@ Participate in our community channels!
 `Backed by Ethereum technology and Openzeppelin Solidity libraries:`
 ![](https://nubo.komun.org/s/Faf4QPqf4qQrHNe/preview)
 
-Trade WFAIR in our partnered Decentralised Exchanges:
+Trade WFAIR in our partnered Decentralised Exchanges (_coming soon_):
 
 
 ![](https://nubo.komun.org/s/m9xAeTmqqbDWCFx/preview)
