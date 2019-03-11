@@ -76,11 +76,11 @@ Participate in our community channels!
 ***
 
 
-`Proyecto realizado como tarea para el Módulo 5: Programación en Ethereum M5T2 en el I Máster en Blockchain Aplicado: Programación, Fiscalidad y Criptoeconomía de la Universidad Europea Miguel Cervantes` 
+`Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the I Master in Applied Blockchain: Programming, Auditing and Cryptoeconomics of the European University Miguel Cervantes` 
 
 ![](https://nubo.komun.org/s/PRr2MPFq53jR8nB/preview)
 
-`Respaldado por la tecnología Ethereum y librerías Open Zeppelin:`
+`Backed by Ethereum technology and Openzeppelin Solidity libraries:`
 ![](https://nubo.komun.org/s/Faf4QPqf4qQrHNe/preview)
 
 Trade WFAIR in our partnered Decentralised Exchanges:
