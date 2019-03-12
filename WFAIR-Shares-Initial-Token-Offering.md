@@ -37,7 +37,7 @@ Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralize
 * `Rate: 1000FAIRT/ETH`
 * `Duration ITO: 21 days (until 1st March)`
 * `Capped: max. 24ETH`
-* Name: `Fair Token`
+* `Name: Fair Token`
 * `Symbol: FAIRT`
 * `Decimals: 18`
 * `Contract address: 0x4a10061267a6bbb55e7a0ba9daa820ccdb38fb07`
