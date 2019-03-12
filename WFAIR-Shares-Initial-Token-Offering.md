@@ -35,11 +35,12 @@ Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralize
 
 ## Details:
 * `Rate: 1000FAIRT/ETH`
-* `Duration ITO: 21 days`
+* `Duration ITO: 21 days (until 1st March)`
 * `Capped: max. 24ETH`
 * Name: `Fair Token`
 * `Symbol: FAIRT`
 * `Decimals: 18`
+* `Contract address: 0x4a10061267a6bbb55e7a0ba9daa820ccdb38fb07`
 * `Contracts source: https://github.com/ecofintech/wfair-initial-token-offering`
 
 # Participate
@@ -75,7 +76,7 @@ Participate in our community channels!
 ***
 
 
-`Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the [I Master in Applied Blockchain: Programming, Fiscalization and Cryptoeconomics](https://www.campusblockchain.es/master-en-blockchain) of the European University Miguel Cervantes` 
+Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the [I Master in Applied Blockchain: Programming, Fiscalization and Cryptoeconomics](https://www.campusblockchain.es/master-en-blockchain) of the European University Miguel Cervantes
 
 ![](https://nubo.komun.org/s/PRr2MPFq53jR8nB/preview)
 
