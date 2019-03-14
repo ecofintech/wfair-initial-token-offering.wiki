@@ -89,4 +89,4 @@ Trade WFAIR in our partnered Decentralised Exchanges (_coming soon_):
 
 ![](https://nubo.komun.org/s/m9xAeTmqqbDWCFx/preview)
 
-*(Disclaimer: FAIRT token emission has educative purposses, nowadays constitute any investment offering or financial instrument. Ecofintech Coop is a cooperative social channel for fintech research founded by the non-profit swiss association "Confédération Democratique des Coopératives" under the articles 63 ff of the Swiss Civil Code.)*
+*(Disclaimer: FAIRT token emission has educative purposses, noways constitute any investment offering or financial instrument. Ecofintech Coop is a cooperative social channel for fintech research founded by the non-profit swiss association "Confédération Democratique des Coopératives" under the articles 63 ff of the Swiss Civil Code.)*
