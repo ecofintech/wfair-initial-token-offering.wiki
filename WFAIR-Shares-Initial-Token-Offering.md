@@ -76,7 +76,8 @@ Participate in our community channels!
 ***
 
 
-Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the [I Master in Applied Blockchain: Programming, Fiscalization and Cryptoeconomics](https://www.campusblockchain.es/master-en-blockchain) of the European University Miguel Cervantes
+Project carried out as a task for _Module 5: Programming in Ethereum M5T2_ in the [I Master in Applied Blockchain: Programming, Fiscalization and Cryptoeconomics](https://www.campusblockchain.es/master-en-blockchain) of the European University Miguel Cervantes.
+
 
 ![](https://nubo.komun.org/s/PRr2MPFq53jR8nB/preview)
 
@@ -88,4 +89,4 @@ Trade WFAIR in our partnered Decentralised Exchanges (_coming soon_):
 
 ![](https://nubo.komun.org/s/m9xAeTmqqbDWCFx/preview)
 
-
+*(Disclaimer: FAIRT token emission has educative purposses, nowadays constitute any investment offering or financial instrument. Ecofintech Coop is a cooperative social channel for fintech research founded by the non-profit swiss association "Confédération Democratique des Coopératives" under the articles 63 ff of the Swiss Civil Code.)*
