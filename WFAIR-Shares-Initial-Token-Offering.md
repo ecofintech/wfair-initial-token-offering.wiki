@@ -1,6 +1,6 @@
 
  <p align="center"> 
-    <img src="https://github.com/ecofintech/wfair-initial-token-offering/blob/master/wfair.png">
+    <img src="https://github.com/ecofintech/wfair-initial-token-offering/blob/master/wfair2.jpeg">
  </p>
 
 
