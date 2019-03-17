@@ -13,7 +13,7 @@
 
 Crowdfunding campaign for developing Wrapped Faircoin (WFAIR). Wrapped Faircoin is an ERC20 token smart contract on Ethereum network backed by Faircoin asset for its use in decentralized exchanges (DEXs) and decentralized applications (DAPPs).
 
-Participants in the Initial Token Offering will receive Fair Token (FAIRT), redeemable at the end of the crowdsale by WFair Income Smart Contract (Lescovex ISC standar, contract name: Income Fair IFAIR).
+Participants in the Initial Token Offering will receive Fair Token (FAIRT), redeemable at the end of the crowdfunding by WFair Income Smart Contract (Lescovex ISC standar, contract name: Income Fair IFAIR).
  <p align="center"> 
     <img src="https://github.com/ecofintech/wfair-initial-token-offering/blob/master/smartcontract3.png">
  </p>
@@ -31,7 +31,7 @@ Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralize
 
 * 10% foundational entity (Ecofintech Coop)
 
-* 90% distributed among FAIRT token holders at the end of crowdsale
+* 90% distributed among FAIRT token holders at the end of crowdfunding
 
 ## Details:
 * `Rate: 1000FAIRT/ETH`
@@ -89,4 +89,4 @@ Trade WFAIR in our partnered Decentralised Exchanges (_coming soon_):
 
 ![](https://nubo.komun.org/s/m9xAeTmqqbDWCFx/preview)
 
-*(Disclaimer: FAIRT token emission has educative purposses, noways constitute any investment offering or financial instrument. Ecofintech Coop is a cooperative social channel for fintech research founded by the non-profit swiss association "Confédération Democratique des Coopératives" under the articles 63 ff of the Swiss Civil Code.)*
+*(Disclaimer: FAIRT token emission has educative and utility purposses, noways constitute any investment offering or financial instrument. Ecofintech Coop is a cooperative social channel for fintech research founded by the non-profit swiss association "Confédération Democratique des Coopératives" under the articles 63 ff of the Swiss Civil Code.)*
