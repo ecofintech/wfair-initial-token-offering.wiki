@@ -13,6 +13,9 @@
 
 Crowdfunding campaign for developing Wrapped Faircoin (WFAIR). Wrapped Faircoin is an ERC20 token smart contract on Ethereum network backed by Faircoin asset for its use in decentralized exchanges (DEXs) and decentralized applications (DAPPs).
 
+[Watch our Proof of Concept video!](https://nubo.komun.org/s/6YeMSoPQMNn7Yoj)
+
+
 Participants in the Initial Token Offering will receive Fair Token (FAIRT), redeemable at the end of the crowdfunding by WFair Income Smart Contract (Lescovex ISC standar, contract name: Income Fair IFAIR).
  <p align="center"> 
     <img src="https://github.com/ecofintech/wfair-initial-token-offering/blob/master/smartcontract3.png">
