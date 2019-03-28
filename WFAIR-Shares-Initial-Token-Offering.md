@@ -26,6 +26,9 @@ Participants in the Initial Token Offering will receive Fair Token (FAIRT), rede
 # Cooperative Custodian Fees
 The Custodian Nodes are the institution who holds the Faircoin assets and mint new WFAIR tokens for the merchants. In the case of WFAIR, this will be played by the Local Nodes Federation of Ecofintech Coop and other certified parties. From the tokens minted, custodian fees will be charged for maintenance of the service. Fees will be charged in WFAIR tokens and exchanged to Ether for its distribution to Income Fair Smart Contract (IFAIR) holders.
 
+[Custodian Nodes paper [en]](https://nubo.komun.org/s/Li6zSfafQR98TKp)
+[documento Nodos Custodios [es]](https://nubo.komun.org/s/ZjWLS6Nz4mPX6Qs)
+
 ### The WFAIR DAO
 
 Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralized Autonomous Organization and to have right to vote on governance concerning WFAIR development and in validation Custodian Nodes and Merchants.
