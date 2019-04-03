@@ -1,4 +1,6 @@
-
+*(Crowdfunding campaign finished. Participants can start interacting with the DAO. For more details contact Ecofintech Coop admin.
+Telegram: https://t.me/joinchat/Iw2hjxEoq_-vM2gB6q7EAQ
+Matrix: #ecofintech:matrix.org)*
 
 
 
