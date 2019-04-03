@@ -79,7 +79,7 @@ This project is an [Ecofintech Coop](https://ecofintech.coop) project licensed u
 
 Participate in our community channels!
 * [Telegram](https://t.me/joinchat/Iw2hjxEoq_-vM2gB6q7EAQ)
-* [Matrix/Riot:](https://about.riot.im/) #ecofintechcoop:matrix.org
+* [Matrix/Riot:](https://about.riot.im/) #ecofintech:matrix.org
 
 
 ***
