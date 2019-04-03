@@ -48,12 +48,14 @@ Holders of IFAIR Income Smart Contract can participate in the WFAIR Decentralize
 * `Contract address: 0x4a10061267a6bbb55e7a0ba9daa820ccdb38fb07`
 * `Contracts source: https://github.com/ecofintech/wfair-initial-token-offering`
 
-# Participate
-Send Ether to:
+# Participation
+
+CAMPAIGN ENDED!!
+Audit participations:
+
 
 * **0x695e0653BD662Ed0Deb7e9ECD480cf51A9c1eF12**
 
-(never send from an exchange)
 
 ### Technical Papers:
 [Whitepaper 1.0 [EN]](https://nubo.komun.org/s/HrgFWJqxM4rSPon)
